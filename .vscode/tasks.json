@@ -1,0 +1,24 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Run Smart Mess (Jetty)",
+            "type": "shell",
+            "command": "mvn jetty:run",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            }
+        },
+        {
+            "label": "Build project",
+            "type": "shell",
+            "command": "mvn clean package",
+            "group": "build"
+        }
+    ]
+}
